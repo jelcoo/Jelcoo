@@ -19,9 +19,3 @@
 ![](https://img.shields.io/badge/Library-Laravel-informational?style=flat&logo=laravel)
 ![](https://img.shields.io/badge/Library-React-informational?style=flat&logo=react)
 ![](https://img.shields.io/badge/Library-Vue-informational?style=flat&logo=vue.js)
-
-## 📈 Statistics
-
-<img src="https://wakatime.com/share/@jelcoo/e0385d20-59a4-4699-a79b-e01a7cbb890e.png" />
-<br/>
-<img src="https://wakatime.com/share/@jelcoo/516d165f-f662-4250-b885-d66d9b6b1d94.png" />
